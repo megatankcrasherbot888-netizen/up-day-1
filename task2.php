@@ -1,0 +1,27 @@
+<?php 
+header('Content-Type: text/html; charset=utf-8'); 
+ 
+$fizzCount = 0; 
+ 
+for ($i = 1; $i <= 30; $i++) { 
+    $parity = ($i % 2 === 0) ? 'чётное' : 'нечётное'; 
+ 
+    if ($i % 3 === 0 && $i % 5 === 0) { 
+        $result = 'FizzBuzz'; 
+    } elseif ($i % 3 === 0) { 
+        $result = 'Fizz'; 
+        $fizzCount++; 
+    } elseif ($i % 5 === 0) { 
+        $result = 'Buzz'; 
+    } else { 
+        $result = $i; 
+    } 
+ 
+    if ($result === $i) { 
+        echo "$result ($parity)<br>"; 
+    } else { 
+        echo "$result ($parity, т.к. $i)<br>"; 
+    } 
+} 
+ 
+echo "<br>Сколько раз было напечатано Fizz: $fizzCount"; 
