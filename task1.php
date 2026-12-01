@@ -1,7 +1,7 @@
 <?php 
 header('Content-Type: text/html; charset=utf-8'); 
  
-$login = "petrov"; 
+$login = "bikbov"; 
 $specials = ["!", "#", "$", "%"]; 
  
 $prefix = mb_strtoupper(mb_substr($login, 0, 3)); 
