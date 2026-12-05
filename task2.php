@@ -42,7 +42,7 @@
     </form>
 
     <?php
-    // Обрабатываем данные только после отправки формы (POST-запроса)
+    // Обрабатываем данные только после отправки формы
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         // Получаем поля из $_POST; ?? '' подставит пустую строку, если поле не пришло
         $fio = trim($_POST['fio'] ?? '');
@@ -68,12 +68,10 @@
         }
 
         if (!empty($errors)) {
-            // Выводим список ошибок красным цветом
             foreach ($errors as $error) {
                 echo '<p style="color:red">' . htmlspecialchars($error) . '</p>';
             }
         } else {
-            // htmlspecialchars() превращает опасные теги (<script> и т.д.) в обычный текст (защита от XSS)
             $safeFio = htmlspecialchars($fio);
             $safeAge = htmlspecialchars((string)(int)$ageRaw);
             $safeLang = htmlspecialchars($lang);
