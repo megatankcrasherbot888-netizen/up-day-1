@@ -32,6 +32,5 @@ echo "Самый дорогой товар: $maxItem — " . formatPrice($maxPri
 echo "Самый дешёвый товар: $minItem — " . formatPrice($minPrice) . "<br>";
 echo "Средняя цена: " . formatPrice($avgPrice) . "<br>";
 
-// Сортируем названия по алфавиту (sort меняет сам массив) и склеиваем в одну строку через implode
 sort($names);
 echo "Список товаров по алфавиту: " . implode(", ", $names) . "<br>";
