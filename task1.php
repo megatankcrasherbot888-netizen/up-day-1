@@ -1,7 +1,6 @@
 <?php
 header('Content-Type: text/html; charset=utf-8');
 
-// Исходные данные
 $rub = 15000;
 $usdRate = 92.5;
 $eurRate = 99.8;
